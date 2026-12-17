@@ -1,4 +1,5 @@
+__pycache__/
 venv/
 data/
-.ipynb_checkpoints/
-__pycache__/
+export_for_review/
+no_image.py
