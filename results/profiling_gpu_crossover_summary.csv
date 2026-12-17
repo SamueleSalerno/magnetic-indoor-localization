@@ -1,0 +1,7 @@
+Hidden_Dim,Architecture,Inf_Robust_Crossover_L*,Train_Robust_Crossover_L*,Non_Monotonic_Steps_>5%
+32,LSTM,"(100, 200]","(200, 500]",Inf_Raw_Med_ms(50->100: 0.183->0.171); Inf_HiPPO_Med_ms(100->200: 0.231->0.218); Train_Raw_Med_ms(50->100: 1.410->1.296)
+32,GRU,"(100, 200]","(200, 500]",Inf_HiPPO_Med_ms(100->200: 0.285->0.249)
+32,BiLSTM,"(100, 200]","(200, 500]",None
+128,LSTM,<= 50,<= 50,None
+128,GRU,<= 50,"(50, 100]",None
+128,BiLSTM,<= 50,<= 50,None

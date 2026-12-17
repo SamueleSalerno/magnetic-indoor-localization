@@ -1,4 +1,4 @@
-Architecture,Raw_E2E_ms,Raw_RNN_ms,HiPPO_E2E_ms,HiPPO_Comp_ms,HiPPO_RNN_ms,FC_ms,RNN_Only_Speedup_x,E2E_Speedup_x,Comp_GPU_Share_%
-LSTM,0.1288,0.1117,0.1909,0.0178,0.1139,0.0165,0.98,0.67,9.3
-GRU,0.1296,0.108,0.2077,0.0182,0.1653,0.0159,0.65,0.62,8.8
-BiLSTM,0.2084,0.1937,0.2568,0.0258,0.1311,0.0171,1.48,0.81,10.0
+Architecture,Raw_Eager_E2E_ms,Raw_Graph_E2E_ms,Raw_Dev_Sum_ms,Raw_Dev_RNN_ms,Raw_Dev_Slice_ms,Raw_Dev_FC_ms,Raw_Host_Gap_ms,HiPPO_Eager_E2E_ms,HiPPO_Graph_E2E_ms,HiPPO_Dev_Sum_ms,HiPPO_Dev_Comp_ms,HiPPO_Dev_RNN_ms,HiPPO_Dev_Slice_ms,HiPPO_Dev_FC_ms,HiPPO_Host_Gap_ms,Eager_E2E_Speedup_x,Graph_E2E_Speedup_x,Dev_E2E_Speedup_x,Dev_RNN_Speedup_x,Comp_Dev_Share_%,Comp_Eager_Share_%
+LSTM,0.135,0.0757,0.0815,0.0782,0.0,0.0032,0.0535,0.173,0.0539,0.0791,0.0141,0.061,0.0,0.0039,0.094,0.77,1.4,1.03,1.28,17.9,8.2
+GRU,0.166,0.0743,0.066,0.0627,0.0,0.0033,0.1,0.2129,0.0543,0.0689,0.0117,0.0539,0.0,0.0033,0.1441,0.78,1.37,0.96,1.16,17.0,5.5
+BiLSTM,0.2165,0.1672,0.1256,0.1201,0.0018,0.0037,0.0909,0.2724,0.0971,0.1071,0.0116,0.0902,0.0016,0.0037,0.1653,0.79,1.72,1.17,1.33,10.8,4.3
